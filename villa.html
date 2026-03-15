@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Luxury Villas</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f3f3f3;
+}
+
+header{
+background:#111;
+padding:15px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.container{
+width:90%;
+margin:auto;
+padding:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:6px;
+}
+
+.card:hover{
+transform:translateY(-5px);
+transition:0.3s;
+}
+
+h1{
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="properties.html">Properties</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="container">
+
+<h1>Luxury Villas</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1613977257363-707ba9348227">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+
+<h3>Sea View Villa</h3>
+Owner: Daniel Smith <br>
+Contact: +91 9877712345 <br>
+Location: Goa
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600585152915-d208bec867a1">
+<img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e">
+<img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1600&q=80" alt="Beach Villa">
+	
+<h3>Sunset Villa</h3>
+Owner: Aman Gupta <br>
+Contact: +91 9899112233 <br>
+Location: Udaipur
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6">
+<img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115">
+<img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde">
+
+<h3>Ocean Breeze Villa</h3>
+Owner: Chris Martin <br>
+Contact: +91 9833445566 <br>
+Location: Kochi
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
+```
